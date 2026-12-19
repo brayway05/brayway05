@@ -3,7 +3,7 @@
 - 💻 Software Engineer @ Pattern
 - 🏫 BS in CS - Machine Learning @ BYU
 - 🏫 MS in CS - Georgia Institue of Technology (in progress)
-- 📁 [Portfolio Website](https://dev.braydenwc.com/)
+- 📁 [Portfolio Website](https://portfolio.braydendev.com/)
 
 ## Languages & Tools
 
